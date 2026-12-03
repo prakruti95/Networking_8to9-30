@@ -1,0 +1,117 @@
+Day 1: Introduction to Networking and OSI Model
+1. What is Networking?
+A computer network is a group of computers and devices connected together so they can communicate and share information.
+Real-life example
+Suppose there are 20 computers in a computer lab.
+If all computers are connected to the same network:
+●	Computer 1 can send a file to Computer 2.
+●	All computers can use the same printer.
+●	Students can access the internet.
+●	Teachers can share files with students.
+●	Computers can communicate with a server.
+This is called networking.
+Simple Definition
+Networking means connecting two or more devices so they can communicate and share data and resources.
+________________________________________
+2. Why Do We Need Networking?
+Networking is used for many purposes.
+1. File Sharing
+One computer can send files to another computer.
+Example:
+Computer A → Network → Computer B
+2. Internet Sharing
+Many computers can use one internet connection.
+             Internet
+                  |
+               Router
+             /   |   \
+           PC1  PC2  PC3
+3. Printer Sharing
+Multiple computers can use one network printer.
+PC1 ----\
+PC2 ----- Network ---- Printer
+PC3 ----/
+4. Communication
+Devices can communicate with each other.
+Examples:
+●	WhatsApp
+●	Email
+●	Video calls
+●	Online games
+All of these use networking.
+5. Server Access
+Students or employees can access files and applications stored on a server.
+Example:
+Student PC → Network → College Server
+________________________________________
+3. Basic Network Terms
+Before learning the OSI model, students should understand some basic terms.
+Node
+Any device connected to a network is called a node.
+Examples:
+●	Computer
+●	Laptop
+●	Mobile
+●	Printer
+●	Server
+●	Router
+________________________________________
+Client
+A device that requests a service is called a client.
+Example:
+When you open a website:
+Your Browser → Requests Website
+Your computer/mobile acts as a client.
+________________________________________
+Server
+A server provides services or resources to clients.
+Example:
+Client → Request → Server
+Client ← Response ← Server
+Example:
+When you open:
+www.google.com
+your computer sends a request to Google's servers.
+________________________________________
+4. What is Data?
+Data means information that is sent from one device to another.
+Examples:
+●	Text
+●	Image
+●	Video
+●	Audio
+●	File
+●	Web page
+Example:
+If you send:
+Hello
+from Computer A to Computer B, the word "Hello" is data.
+________________________________________
+5. What Happens When We Send Data?
+This is an important concept.
+Suppose:
+Computer A → Computer B
+Computer A wants to send:
+Hello
+The data does not simply travel directly.
+It passes through different networking processes.
+The OSI Model helps us understand these processes.
+________________________________________
+6. What is the OSI Model?
+OSI stands for:
+Open Systems Interconnection
+The OSI model is a 7-layer model used to understand how devices communicate over a network.
+It divides network communication into seven different layers.
+The 7 Layers
+7. Application
+6. Presentation
+5. Session
+4. Transport
+3. Network
+2. Data Link
+1. Physical
+Easy way to remember:
+A P S T N D P
+Another common sentence:
+All People Seem To Need Data Processing
+________________________________________
