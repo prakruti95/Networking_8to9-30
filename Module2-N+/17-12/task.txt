@@ -1,0 +1,10 @@
+1. script -> 
+write -> A [static/dynamic]
+open ->  B
+
+2. script ->
+write -> A 
+open -> B[camera open ,photo capture ,that should be save in A]
+
+3.
+Diagram
